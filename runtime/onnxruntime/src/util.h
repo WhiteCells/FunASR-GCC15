@@ -4,6 +4,7 @@
 #include <memory>
 #include <unordered_map>
 #include <deque>
+#include <stdint.h>
 #include "tensor.h"
 
 using namespace std;
